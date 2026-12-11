@@ -1,0 +1,20 @@
+{
+  "name": "com.ram.spatial-ui",
+  "version": "1.0.0",
+  "displayName": "Spatial UI",
+  "description": "Self-contained world-space VR UI helpers for Unity 6: lazy body-locked dock follower, demand-snapped popup anchors, reveal/fade popups safe with collider-based XR pointers, and angular panel spacing solver. Zero external dependencies.",
+  "unity": "6000.0",
+  "keywords": [
+    "vr",
+    "xr",
+    "ui",
+    "spatial",
+    "popup",
+    "dock"
+  ],
+  "author": {
+    "name": "Ram"
+  },
+  "dependencies": {},
+  "license": "MIT"
+}
