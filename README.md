@@ -1,5 +1,12 @@
 # SpatialUI
 
+[![Unity 6](https://img.shields.io/badge/Unity-6000.0-000000?logo=unity&logoColor=white)](https://unity.com/releases/editor/archive)
+[![UPM](https://img.shields.io/badge/UPM-com.ram.spatial--ui-2563eb)](package.json)
+[![License: MIT](https://img.shields.io/badge/License-MIT-22c55e.svg)](LICENSE.md)
+[![GitHub release](https://img.shields.io/github/v/release/ramalingamthangamani/unity-spatial-ui?label=release)](https://github.com/ramalingamthangamani/unity-spatial-ui/releases)
+
+> **Spatial UI** — self-contained world-space VR UI helpers: body-locked docks, snapped popup anchors, tweened popups and angular panel spacing. Unity 6.
+
 A small, self-contained module for **world-space UI that follows the wearer and opens panels above
 the controls that raise them**. Built for this project's main-menu dock, written to be lifted out
 of it.
@@ -9,7 +16,7 @@ of it.
 Package Manager ▸ **Add package from git URL** (or **Add package from disk…** pointing at `package.json`), or add to `Packages/manifest.json`:
 
 ```json
-"com.ram.spatial-ui": "https://github.com/ramalingamthangamani/Spatial-UI.git#v1.0.0"
+"com.ram.spatial-ui": "https://github.com/ramalingamthangamani/unity-spatial-ui.git#v1.0.0"
 ```
 
 Or copy the folder into `Assets/`. There is nothing to configure, no manager to place, and no other folder to bring with it.
@@ -63,3 +70,24 @@ project already uses them; nothing here will object.
 the price of the module having no outward dependencies, and it is a much smaller price than a
 dependency that has to be untangled at every reuse. If a third curve is ever needed here, that is
 the moment to reach for a real tweening library instead.
+
+---
+
+## Requirements
+
+- Unity **6000.0** (Unity 6) or newer
+- No external packages - `UnityEngine` only
+
+## Documentation
+
+- [Documentation~/index.md](Documentation~/index.md) - full package guide
+- [CHANGELOG.md](CHANGELOG.md) - release history
+- [LICENSE.md](LICENSE.md) - MIT license
+
+## Contributing
+
+Issues and pull requests are welcome. For larger changes, please open an issue first so the approach can be discussed.
+
+## License
+
+MIT License — Copyright (c) 2026 VR Knee Surgery. See [LICENSE.md](LICENSE.md).
